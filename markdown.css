@@ -1,0 +1,145 @@
+/* ========================
+   Base styling - Adobe Theme
+   ======================== */
+   body {
+    font-family: "Adobe Clean", "Source Sans Pro", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #2c2c2c; /* Adobe dark gray for text */
+    background-color: #ffffff; /* clean white background */
+    padding: 24px;
+  }
+  
+  /* ========================
+     Headings - Adobe Red Accent
+     ======================== */
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: 1.6em;
+    margin-bottom: 0.6em;
+    line-height: 1.25;
+    color: #EB1000; /* Adobe signature red */
+  }
+  
+  h1 { font-size: 2em; border-bottom: 2px solid #EB1000; padding-bottom: 0.3em; }
+  h2 { font-size: 1.6em; border-bottom: 1px solid #BDBDBD; padding-bottom: 0.3em; }
+  h3 { font-size: 1.3em; }
+  
+  /* ========================
+     Paragraphs & links - Adobe Theme
+     ======================== */
+  p { margin: 0.8em 0; }
+  
+  a {
+    color: #1473E6; /* Adobe blue for links */
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  a:hover { 
+    color: #EB1000; /* Adobe red on hover */
+    text-decoration: underline; 
+  }
+  
+  /* ========================
+     Lists
+     ======================== */
+  ul, ol { padding-left: 2em; margin: 0.8em 0; }
+  li { margin: 0.4em 0; }
+  
+  /* ========================
+     Blockquotes - Adobe Style
+     ======================== */
+  blockquote {
+    margin: 1em 0;
+    padding: 0.5em 1em;
+    color: #505050; /* Adobe medium gray */
+    border-left: 4px solid #EB1000; /* Adobe red accent */
+    background-color: #FAFAFA; /* subtle gray background */
+  }
+  
+  /* ========================
+     Inline code - Adobe Theme
+     ======================== */
+  code {
+    font-family: "Source Code Pro", "Consolas", "Monaco", monospace;
+    font-size: 0.9em;
+    background-color: #F5F5F5; /* Adobe light gray */
+    color: #D7373F; /* Adobe red variant for code */
+    padding: 0.2em 0.4em;
+    border-radius: 3px;
+    border: 1px solid #E1E1E1;
+  }
+  
+  /* ========================
+     Code blocks - Adobe Theme
+     ======================== */
+  pre {
+    background-color: #2C2C2C; /* Adobe dark gray */
+    padding: 16px;
+    overflow: auto;
+    border-radius: 4px;
+    margin: 1em 0;
+    border: 1px solid #404040;
+  }
+  
+  pre code {
+    background: none; /* remove double background */
+    color: #F5F5F5; /* light text on dark background */
+    font-family: "Source Code Pro", "Consolas", monospace;
+    border: none;
+  }
+  
+  /* ========================
+     Syntax highlighting - Adobe Dark Theme
+     ======================== */
+  .token.comment { color: #6A9955; font-style: italic; } /* muted green */
+  .token.keyword { color: #FA7070; } /* Adobe red tint */
+  .token.string { color: #F0C674; } /* warm yellow */
+  .token.number { color: #B5CEA8; } /* soft green */
+  .token.function { color: #1473E6; } /* Adobe blue */
+  .token.class-name { color: #4EC9B0; } /* teal */
+  .token.operator { color: #D4D4D4; } /* light gray */
+  .token.variable { color: #9CDCFE; } /* light blue */
+  .token.constant { color: #FA7070; } /* Adobe red tint */
+  
+  /* ========================
+     Tables - Adobe Theme
+     ======================== */
+  table {
+    border-collapse: collapse;
+    margin: 1em 0;
+    width: 100%;
+    border: 1px solid #E1E1E1;
+  }
+  
+  th, td {
+    border: 1px solid #E1E1E1;
+    padding: 8px 12px;
+    text-align: left;
+  }
+  
+  th { 
+    background-color: #2C2C2C; /* Adobe dark gray */
+    color: #FFFFFF; /* white text */
+    font-weight: 700; 
+  }
+  
+  tr:nth-child(even) {
+    background-color: #FAFAFA; /* subtle zebra striping */
+  }
+  
+  /* ========================
+     Horizontal rules - Adobe Theme
+     ======================== */
+  hr { 
+    border: none; 
+    border-top: 2px solid #EB1000; /* Adobe red divider */
+    margin: 2em 0; 
+    opacity: 0.3;
+  }
+  
+  /* ========================
+     Images
+     ======================== */
+  img { max-width: 100%; }
+  
