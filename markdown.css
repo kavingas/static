@@ -1,145 +1,189 @@
 /* ========================
-   Base styling - Adobe Theme
+   Base styling - Adobe Theme (Email-safe)
    ======================== */
-   body {
-    font-family: "Adobe Clean", "Source Sans Pro", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 15px;
-    line-height: 1.6;
-    color: #2c2c2c; /* Adobe dark gray for text */
-    background-color: #ffffff; /* clean white background */
-    padding: 24px;
-  }
-  
-  /* ========================
-     Headings - Adobe Red Accent
-     ======================== */
-  h1, h2, h3, h4, h5, h6 {
-    font-weight: 700;
-    margin-top: 1.6em;
-    margin-bottom: 0.6em;
-    line-height: 1.25;
-    color: #EB1000; /* Adobe signature red */
-  }
-  
-  h1 { font-size: 2em; border-bottom: 2px solid #EB1000; padding-bottom: 0.3em; }
-  h2 { font-size: 1.6em; border-bottom: 1px solid #BDBDBD; padding-bottom: 0.3em; }
-  h3 { font-size: 1.3em; }
-  
-  /* ========================
-     Paragraphs & links - Adobe Theme
-     ======================== */
-  p { margin: 0.8em 0; }
-  
-  a {
-    color: #1473E6; /* Adobe blue for links */
-    text-decoration: none;
-    transition: color 0.2s ease;
-  }
-  a:hover { 
-    color: #EB1000; /* Adobe red on hover */
-    text-decoration: underline; 
-  }
-  
-  /* ========================
-     Lists
-     ======================== */
-  ul, ol { padding-left: 2em; margin: 0.8em 0; }
-  li { margin: 0.4em 0; }
-  
-  /* ========================
-     Blockquotes - Adobe Style
-     ======================== */
-  blockquote {
-    margin: 1em 0;
-    padding: 0.5em 1em;
-    color: #505050; /* Adobe medium gray */
-    border-left: 4px solid #EB1000; /* Adobe red accent */
-    background-color: #FAFAFA; /* subtle gray background */
-  }
-  
-  /* ========================
-     Inline code - Adobe Theme
-     ======================== */
-  code {
-    font-family: "Source Code Pro", "Consolas", "Monaco", monospace;
-    font-size: 0.9em;
-    background-color: #F5F5F5; /* Adobe light gray */
-    color: #D7373F; /* Adobe red variant for code */
-    padding: 0.2em 0.4em;
-    border-radius: 3px;
-    border: 1px solid #E1E1E1;
-  }
-  
-  /* ========================
-     Code blocks - Adobe Theme
-     ======================== */
-  pre {
-    background-color: #2C2C2C; /* Adobe dark gray */
-    padding: 16px;
-    overflow: auto;
-    border-radius: 4px;
-    margin: 1em 0;
-    border: 1px solid #404040;
-  }
-  
-  pre code {
-    background: none; /* remove double background */
-    color: #F5F5F5; /* light text on dark background */
-    font-family: "Source Code Pro", "Consolas", monospace;
-    border: none;
-  }
-  
-  /* ========================
-     Syntax highlighting - Adobe Dark Theme
-     ======================== */
-  .token.comment { color: #6A9955; font-style: italic; } /* muted green */
-  .token.keyword { color: #FA7070; } /* Adobe red tint */
-  .token.string { color: #F0C674; } /* warm yellow */
-  .token.number { color: #B5CEA8; } /* soft green */
-  .token.function { color: #1473E6; } /* Adobe blue */
-  .token.class-name { color: #4EC9B0; } /* teal */
-  .token.operator { color: #D4D4D4; } /* light gray */
-  .token.variable { color: #9CDCFE; } /* light blue */
-  .token.constant { color: #FA7070; } /* Adobe red tint */
-  
-  /* ========================
-     Tables - Adobe Theme
-     ======================== */
-  table {
-    border-collapse: collapse;
-    margin: 1em 0;
-    width: 100%;
-    border: 1px solid #E1E1E1;
-  }
-  
-  th, td {
-    border: 1px solid #E1E1E1;
-    padding: 8px 12px;
-    text-align: left;
-  }
-  
-  th { 
-    background-color: #2C2C2C; /* Adobe dark gray */
-    color: #FFFFFF; /* white text */
-    font-weight: 700; 
-  }
-  
-  tr:nth-child(even) {
-    background-color: #FAFAFA; /* subtle zebra striping */
-  }
-  
-  /* ========================
-     Horizontal rules - Adobe Theme
-     ======================== */
-  hr { 
-    border: none; 
-    border-top: 2px solid #EB1000; /* Adobe red divider */
-    margin: 2em 0; 
-    opacity: 0.3;
-  }
-  
-  /* ========================
-     Images
-     ======================== */
-  img { max-width: 100%; }
-  
+body {
+  font-family: "Adobe Clean", "Source Sans Pro", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #2c2c2c;
+  background-color: #ffffff;
+  padding: 24px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* ========================
+   Headings - Adobe Red Accent
+   ======================== */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  margin-top: 1.6em;
+  margin-bottom: 0.5em;
+  line-height: 1.25;
+  color: #1a1a1a;
+}
+
+h1 {
+  font-size: 2em;
+  color: #EB1000;
+  border-bottom: 3px solid #EB1000;
+  padding-bottom: 0.3em;
+  margin-top: 0.4em;
+}
+
+h2 {
+  font-size: 1.6em;
+  color: #2c2c2c;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 0.3em;
+  padding-left: 10px;
+  border-left: 4px solid #EB1000;
+}
+
+h3 {
+  font-size: 1.25em;
+  color: #EB1000;
+  padding-left: 8px;
+  border-left: 3px solid #BDBDBD;
+}
+
+h4 { font-size: 1.05em; color: #505050; text-transform: uppercase; letter-spacing: 0.05em; }
+h5 { font-size: 0.95em; color: #707070; }
+h6 { font-size: 0.9em; color: #909090; }
+
+/* ========================
+   Paragraphs & links
+   ======================== */
+p { margin: 0.85em 0; }
+
+a {
+  color: #1473E6;
+  text-decoration: none;
+  border-bottom: 1px solid #1473E6;
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: #EB1000;
+  border-bottom-color: #EB1000;
+}
+
+/* ========================
+   Lists
+   ======================== */
+ul, ol { padding-left: 2em; margin: 0.8em 0; }
+li { margin: 0.45em 0; }
+
+/* ========================
+   Blockquotes - Adobe Style
+   ======================== */
+blockquote {
+  margin: 1.2em 0;
+  padding: 0.7em 1.2em;
+  color: #505050;
+  border-left: 4px solid #EB1000;
+  background-color: #FAFAFA;
+  border-radius: 0 4px 4px 0;
+  font-style: italic;
+}
+
+/* ========================
+   Inline code
+   ======================== */
+code {
+  font-family: "Source Code Pro", "Consolas", "Monaco", monospace;
+  font-size: 0.875em;
+  background-color: #FFF0F0;
+  color: #D7373F;
+  padding: 0.2em 0.45em;
+  border-radius: 4px;
+  border: 1px solid #f0d0d0;
+  font-weight: 500;
+}
+
+/* ========================
+   Code blocks
+   ======================== */
+pre {
+  background-color: #2C2C2C;
+  padding: 16px 20px;
+  overflow: auto;
+  border-radius: 6px;
+  margin: 1.2em 0;
+  border: 1px solid #404040;
+}
+
+pre code {
+  background: none;
+  color: #d4d4d4;
+  font-family: "Source Code Pro", "Consolas", monospace;
+  border: none;
+  font-size: 0.9em;
+  padding: 0;
+}
+
+/* ========================
+   Syntax highlighting
+   ======================== */
+.token.comment    { color: #6A9955; font-style: italic; }
+.token.keyword    { color: #FA7070; font-weight: 600; }
+.token.string     { color: #F0C674; }
+.token.number     { color: #B5CEA8; }
+.token.function   { color: #1473E6; }
+.token.class-name { color: #4EC9B0; }
+.token.operator   { color: #D4D4D4; }
+.token.variable   { color: #9CDCFE; }
+.token.constant   { color: #FA7070; }
+.token.punctuation{ color: #808080; }
+
+/* ========================
+   Tables - Adobe Theme
+   ======================== */
+table {
+  border-collapse: collapse;
+  margin: 1.2em 0;
+  width: 100%;
+  border: 1px solid #E1E1E1;
+}
+
+th, td {
+  border: 1px solid #E1E1E1;
+  padding: 9px 14px;
+  text-align: left;
+}
+
+th {
+  background-color: #2C2C2C;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+tr:nth-child(even) { background-color: #FAFAFA; }
+
+/* ========================
+   Horizontal rules
+   ======================== */
+hr {
+  border: none;
+  border-top: 2px solid #EB1000;
+  margin: 2em 0;
+  opacity: 0.35;
+}
+
+/* ========================
+   Images
+   ======================== */
+img {
+  max-width: 100%;
+  border-radius: 4px;
+  display: block;
+  margin: 1em auto;
+}
+
+/* ========================
+   Strong & emphasis
+   ======================== */
+strong { color: #1a1a1a; font-weight: 700; }
+em { color: #505050; }
